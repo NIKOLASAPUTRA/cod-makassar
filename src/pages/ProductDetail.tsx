@@ -1,0 +1,16 @@
+import { useEffect,useState } from 'react'
+import { ArrowLeft,ArrowRight,MessageCircle,ShoppingBag,ChevronLeft,ChevronRight } from 'lucide-react'
+import { Link,useParams } from 'react-router-dom'
+import { getProducts } from '../lib/api'
+import { demoProducts } from '../lib/data'
+import type {Product} from '../lib/types'
+import {rupiah} from '../components/ProductCard'
+export default function ProductDetail(){
+ const {slug}=useParams(),[products,setProducts]=useState<Product[]>(demoProducts),[active,setActive]=useState(0)
+ useEffect(()=>{getProducts().then(setProducts).catch(console.error)},[])
+ const p=products.find(x=>x.slug===slug)
+ if(!p)return <main className="container page-content"><div className="empty-state"><h2>Produk tidak ditemukan</h2><Link to="/produk" className="text-link">Kembali ke katalog</Link></div></main>
+ const msg=`Halo Admin COD MAKASSAR!%0A%0ASaya tertarik dengan produk berikut:%0A Nama Produk: ${p.name}%0A Merek: ${p.brand}%0A Harga: ${rupiah(p.price)}%0A Ukuran: ${p.size}%0A Kondisi: ${p.condition}%0A%0AApakah produk ini masih tersedia? Saya ingin bertanya lebih lanjut dan melakukan negosiasi harga.%0A%0ATerima kasih.`
+ const images=p.images?.length?p.images:['https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80']
+ return <main className="container page-content"><Link to="/produk" className="back-link"><ArrowLeft size={16}/> Kembali ke koleksi</Link><div className="detail-grid"><div className="detail-gallery"><div className="detail-main-image"><img src={images[active]} alt={p.name}/>{images.length>1&&<><button className="gallery-arrow left" onClick={()=>setActive((active+images.length-1)%images.length)}><ChevronLeft/></button><button className="gallery-arrow right" onClick={()=>setActive((active+1)%images.length)}><ChevronRight/></button></>}</div><div className="detail-thumbs">{images.map((im,i)=><button className={active===i?'active':''} key={im+i} onClick={()=>setActive(i)}><img src={im} alt={`${p.name} ${i+1}`}/></button>)}</div></div><div className="detail-copy"><div className="eyebrow">{p.brand} · {p.category}</div><h1>{p.name}</h1><div className="detail-price">{rupiah(p.price)}</div><span className="negotiable">HARGA MASIH BISA DINEGOSIASIKAN</span><div className="detail-specs"><div><small>UKURAN</small><b>{p.size}</b></div><div><small>KONDISI</small><b>{p.condition}</b></div><div><small>KETERSEDIAAN</small><b>{p.status==='available'?'Tersedia':'Terjual'}</b></div></div><h3>Deskripsi produk</h3><p>{p.description}</p>{p.is_demo&&<p className="demo-warning">Catatan: Ini adalah produk contoh untuk demonstrasi website, bukan stok asli COD MAKASSAR.</p>}<div className="detail-actions"><a className="btn btn-primary" href={`https://wa.me/6282395297744?text=${msg}`} target="_blank" rel="noreferrer"><MessageCircle size={18}/> Negosiasi via WhatsApp</a><a className="btn btn-outline" href={p.shopee_url||'https://shopee.co.id/nikolasaputra2004'} target="_blank" rel="noreferrer"><ShoppingBag size={18}/> Beli melalui Shopee <ArrowRight size={16}/></a></div><p className="detail-footnote">Pastikan ketersediaan dan detail kondisi produk kepada admin sebelum melakukan pembelian.</p></div></div></main>
+}
