@@ -1,4 +1,4 @@
-﻿import { supabase, hasSupabase } from './supabase'
+import { supabase, hasSupabase } from './supabase'
 import { demoProducts, demoCategories } from './data'
 import type { Product, Category } from './types'
 
