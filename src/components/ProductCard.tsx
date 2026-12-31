@@ -1,0 +1,8 @@
+import { ArrowUpRight, MessageCircle } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import type { Product } from '../lib/types'
+export const rupiah=(n:number)=>new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(n)
+export default function ProductCard({product}:{product:Product}){
+ const img=product.images?.[0] || 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80'
+ return <article className="product-card"><Link to={`/produk/${product.slug}`} className="product-image"><img src={img} alt={product.name}/>{product.featured&&<span className="featured-tag">PILIHAN</span>}{product.status==='sold'&&<span className="sold-overlay">TERJUAL</span>}</Link><div className="product-info"><div className="product-brand">{product.brand}</div><Link to={`/produk/${product.slug}`} className="product-name">{product.name}</Link><div className="product-meta"><span>Size {product.size}</span><span>{product.condition}</span></div><div className="product-bottom"><strong>{rupiah(product.price)}</strong><a aria-label="Tanya via WhatsApp" href={`https://wa.me/6282395297744?text=${encodeURIComponent(`Halo Admin COD MAKASSAR! Saya tertarik dengan ${product.name} (${product.brand}) seharga ${rupiah(product.price)}. Apakah masih tersedia?`)}`} target="_blank" rel="noreferrer"><MessageCircle size={17}/></a></div>{product.is_demo&&<small className="demo-note">Produk contoh / demo</small>}</div></article>
+}
