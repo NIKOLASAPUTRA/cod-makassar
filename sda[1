@@ -1,0 +1,154 @@
+node_modules/.bin/esbuild:14: trailing whitespace.
+[32m+[m[32melse[m[41m [m
+node_modules/.bin/nanoid:14: trailing whitespace.
+[32m+[m[32melse[m[41m [m
+node_modules/.bin/rollup:14: trailing whitespace.
+[32m+[m[32melse[m[41m [m
+node_modules/.bin/vite:14: trailing whitespace.
+[32m+[m[32melse[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:322: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:429: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:434: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:697: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:921: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1585: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1588: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1594: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1596: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1599: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1601: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1606: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1613: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1616: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1636: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1639: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1645: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1647: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1789: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1805: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1807: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1809: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1812: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1815: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1823: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1826: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1830: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1835: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1840: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1848: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1862: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1866: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1873: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1889: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1894: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1897: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1900: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1906: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1923: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1930: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1938: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1943: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1953: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1965: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1976: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1986: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1988: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1990: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1993: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:1996: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2004: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2007: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2011: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2016: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2021: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2029: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2043: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2047: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2054: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2070: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2075: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2078: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2081: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2087: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2104: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2111: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2119: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2124: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2134: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2146: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2157: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2159: trailing whitespace.
+[32m+[m[32m>[m[41m [m
+node_modules/@rollup/rollup-win32-x64-gnu/LICENSE.md:2161: trailing whitespace.
+[32m+[m[32m>[m
