@@ -1,4 +1,4 @@
-import { supabase, hasSupabase } from './supabase'
+﻿import { supabase, hasSupabase } from './supabase'
 import { demoProducts, demoCategories } from './data'
 import type { Product, Category } from './types'
 
@@ -16,7 +16,7 @@ export async function getCategories(): Promise<Category[]> {
 }
 export async function saveProduct(product: Partial<Product>, files: File[] = []) {
   if(!supabase) throw new Error('Supabase belum dikonfigurasi. Isi file .env.local terlebih dahulu.')
-  const payload = {...product, slug: product.slug || slugify(product.name || 'produk'), is_published:true}
+  const payload = {...product, category_id: product.category_id?.trim() || null, slug: product.slug || slugify(product.name || 'produk'), is_published:true}
   delete (payload as any).images; delete (payload as any).category
   const {data,error}=product.id ? await supabase.from('products').update(payload).eq('id',product.id).select().single() : await supabase.from('products').insert(payload).select().single()
   if(error) throw error
